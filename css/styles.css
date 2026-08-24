@@ -99,9 +99,9 @@ header {
     display: flex;               /* ALIGNEMENT GLOBAL */
     align-items: center;         /* CENTRAGE VERTICAL */
     justify-content: space-between; /* LOGO À GAUCHE / NAV À DROITE */
-    min-height: 128px;
+    min-height: 100px;
     /* background: var(--col_blue_dark); */
-    background: url("../assets/Layout/banniere1.png");
+    background: url("../assets/Layout/banniere3.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -112,7 +112,7 @@ header {
 
 .minlogo{
 display: block;
-    max-height: 48px;            /* NE DÉPASSE JAMAIS LE HEADER */
+    max-height: 55px;            /* NE DÉPASSE JAMAIS LE HEADER */
     width: auto;
     height: auto;
 }
@@ -519,7 +519,11 @@ footer {
     padding: 10px clamp(16px, 4vw, 40px) 16px;
     font-size: clamp(1.3rem, 5vw, 2rem);
     font-weight: 600;
-    background-color: var(--col_blue_dark2);
+        background: url("../assets/Layout/banniere2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* background-color: var(--col_blue_dark2); */
     color: var(--col_white);
 }
 
